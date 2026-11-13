@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+*.local
+/.claude
+.env
+.env.*
+!.env.example
+/pic.png
+/pic1.jpeg
+/sushmita-the-series.zip
+/public/assets/Sushmita_Dasari_Resume.pdf
