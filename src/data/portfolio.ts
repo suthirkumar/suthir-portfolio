@@ -176,6 +176,52 @@ export const projects: Project[] = [
     motif: 'shield',
   },
   {
+    id: 'nova-ai',
+    title: 'NOVA AI',
+    year: '2026',
+    genre: 'Generative AI • Agentic AI • RAG',
+    logline:
+      'A local-first intelligent AI assistant combining conversational AI, document intelligence, personal knowledge management and agent-based productivity tools.',
+    stack: [
+      'Python 3.12',
+      'Flask',
+      'Ollama',
+      'Qwen3 0.6B',
+      'Sentence Transformers',
+      'ChromaDB',
+      'SQLite',
+      'PyPDF',
+      'HTML / CSS / JavaScript',
+    ],
+    build: [
+      'Developed a local-first AI assistant using Ollama and Qwen3 0.6B for locally running language model inference.',
+      'Implemented Retrieval-Augmented Generation (RAG) to enable question answering over uploaded PDF and TXT documents.',
+      'Integrated Sentence Transformers and ChromaDB for semantic embeddings and vector-based document retrieval.',
+      'Built personal notes, memory and conversation history management features.',
+      'Developed productivity tools including calculator, date-time and document utilities.',
+      'Implemented reviewed, allowlisted agent actions and an activity analytics dashboard.',
+    ],
+    features: [
+      'Local LLM-powered conversational AI',
+      'PDF and TXT document intelligence',
+      'Retrieval-Augmented Generation (RAG)',
+      'Semantic search and vector retrieval',
+      'Personal notes and memory',
+      'AI agent with productivity tools',
+      'Conversation history management',
+      'Activity analytics dashboard',
+    ],
+    metrics: [],
+    github: 'https://github.com/suthirkumar/NOVA-AI',
+    palette: {
+      from: '#100722',
+      via: '#452080',
+      to: '#070611',
+      accent: '#a78bfa',
+    },
+    motif: 'flow',
+  },
+  {
     id: 'foot-ulcer-detection',
     title: 'AI-Based Foot Ulcer Detection',
     year: '2025–2026',
@@ -454,6 +500,7 @@ export const skillEvidence: Record<string, string[]> = {
   Python: [
     'MotorGuard AI',
     'Foot Ulcer Detection',
+    'NOVA AI',
   ],
 
   Java: [
@@ -629,6 +676,15 @@ export const seasons: Season[] = [
         runtime: '2026',
         palette: jade,
       },
+      {
+        code: 'S03 E04',
+        title: 'The AI Agent Developer',
+        description:
+          'Built NOVA AI, a local-first intelligent assistant integrating language models, Retrieval-Augmented Generation, semantic search and productivity tools.',
+        tags: ['Generative AI', 'Ollama', 'RAG', 'Agentic AI'],
+        runtime: '2026',
+        palette: violet,
+      },
     ],
   },
   {
@@ -711,6 +767,13 @@ export const topPicks: TopPick[] = [
     detail: 'Electric Motor Predictive Maintenance',
     palette: jade,
     projectId: 'motor-guard-ai',
+  },
+  {
+    label: 'Featured project',
+    title: 'NOVA AI',
+    detail: 'Local AI Assistant · Agentic AI · RAG',
+    palette: violet,
+    projectId: 'nova-ai',
   },
   {
     label: 'Healthcare AI',
@@ -803,10 +866,11 @@ export const introSlides: IntroSlide[] = [
     title: 'Building intelligent solutions.',
     lines: [
       'MotorGuard AI – Electric Motor Predictive Maintenance',
+      'NOVA AI – Local Intelligent AI Assistant',
       'AI-Based Foot Ulcer Detection – Deep Learning',
       'SportifyHub – Java and Spring Boot Backend',
     ],
-    chips: ['MotorGuard AI', 'Healthcare AI', 'SportifyHub'],
+    chips: ['MotorGuard AI', 'NOVA AI', 'Healthcare AI', 'SportifyHub'],
   },
   {
     kicker: 'Experience',
